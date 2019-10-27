@@ -10,4 +10,4 @@ The machine is expected to deploy a number of small size traffic cones within a 
 * The machine must be fully autonomous, and no interaction with an external PC or remote control is permitted during the operation. 
 
 # Operation
-The machine is initially positioned behind the Start Line in standby mode. The operation begins by pressing the <* *start* *> button on the keypad.
+The machine is initially positioned behind the Start Line in standby mode. The operation begins by pressing the <*start*> button on the keypad.
