@@ -10,5 +10,8 @@ Hongyu is in charge of developing the embedded software for the robotic system.
 Ryan is responsible for constructing the digital and analog interfacing electronics to connect the sensors and actuators to the microcontroller board. 
 
 # Yutong (Irina) Zhu
+
+<img src="https://github.com/Ryan-Zeyuan-Chen/traffic-cone-deployment-robot/blob/master/Images/Team/Yutong_Square.jpeg" width="200" height="200"/>
+
 ### Mechanical Engineer (Mechanism and Actuation)
 Yutong is responsible for constructing the platform, structure, frames, and incorporating actuators and mechanisms required in the robotic system.
