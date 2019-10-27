@@ -9,8 +9,6 @@ Working on interesting and challenging design projects will provide us with exte
 The goal of our project is to design and manufacture the scaled-down, proof-of-concept prototype of a mobile platform that can travel along a designated lane and deploy traffic cones. 
 
 # Team 
-Embedded Software Engineer - Hongyu (Charlie) Chen
-
-Electrical Engineer - Ryan Chen
-
-Mechanical Engineer - Yutong (Irina) Zhu
+* Embedded Software Engineer - Hongyu (Charlie) Chen
+* Electrical Engineer - Ryan Chen
+* Mechanical Engineer - Yutong (Irina) Zhu
