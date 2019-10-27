@@ -1,6 +1,6 @@
 # Hongyu (Charlie) Chen
 ### Embedded Software Engineer (Processing and Control)
-Hongyu is in charge of developing the embedded software for the robotic system. 
+Hongyu is an Engineering Science student majoring in [Machine Intelligence](https://engsci.utoronto.ca/explore_our_program/majors/machine-intelligence/). As the embedded software engineer for the team, she is in charge of developing the embedded software for the robotic system. 
 
 # Ryan Chen
 
