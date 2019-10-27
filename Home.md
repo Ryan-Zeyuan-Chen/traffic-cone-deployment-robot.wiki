@@ -14,3 +14,10 @@ The goal of our project is to design and manufacture the scaled-down, proof-of-c
 * Mechanical Engineer - Yutong (Irina) Zhu
 
 [[https://github.com/Ryan-Zeyuan-Chen/traffic-cone-deployment-robot/blob/master/Images/Team%20Moments%202.jpg]]
+
+# Robot
+The robot was designed and built to exceed the competitions requirements with the following features:
+* Interactive LCD and keypad user interface 
+* Automatic return for reloading 
+* Fast and accurate driving with lane detection
+* Accurate and flexible cone deployment via omnidirectional motion supported by Mecanum wheels.
