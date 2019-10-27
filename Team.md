@@ -14,4 +14,4 @@ Ryan is responsible for constructing the digital and analog interfacing electron
 <img src="https://github.com/Ryan-Zeyuan-Chen/traffic-cone-deployment-robot/blob/master/Images/Team/Yutong_Square.jpeg" width="200" height="200"/>
 
 ### Mechanical Engineer (Mechanism and Actuation)
-Yutong is responsible for constructing the platform, structure, frames, and incorporating actuators and mechanisms required in the robotic system.
+Yutong is responsible for constructing the platform, structure, frames, and incorporating actuators and mechanisms required in the robotic system. In addition to the design and fabrication of these mechanical components, she also assigned the locations of the sensors and circuit boards to produce an optimally compact robot. 
