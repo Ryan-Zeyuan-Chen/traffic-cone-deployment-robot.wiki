@@ -13,4 +13,4 @@ The goal of our project is to design and manufacture the scaled-down, proof-of-c
 * Electrical Engineer - Ryan Chen
 * Mechanical Engineer - Yutong (Irina) Zhu
 
-![](Images/Team Moments 2.jpg)
+![[https://https://github.com/Ryan-Zeyuan-Chen/traffic-cone-deployment-robot/tree/master/Images/Team%20Moments%202.jpg]]
