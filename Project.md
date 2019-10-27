@@ -8,3 +8,6 @@ The machine is expected to deploy a number of small size traffic cones within a 
 * The machine must have an easily-accessible emergency STOP switch that stops all the mechanical moving parts immediately. 
 * The machine must use its own on-board power supply during the operation.
 * The machine must be fully autonomous, and no interaction with an external PC or remote control is permitted during the operation. 
+
+# Operation
+The machine is initially positioned behind the Start Line in standby mode. The operation begins by pressing the <* *start* *> button on the keypad.
