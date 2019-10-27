@@ -10,4 +10,4 @@ The machine is expected to deploy a number of small size traffic cones within a 
 * The machine must be fully autonomous, and no interaction with an external PC or remote control is permitted during the operation. 
 
 # Operation
-The machine is initially positioned behind the Start Line in standby mode. The operation begins by pressing the <*start*> button on the keypad.
+The machine is initially positioned behind the Start Line in standby mode. The operation begins by pressing the <*start*> button on the keypad. The robot then travels along the lane until it detects a hole or crack. If the machine detects a hole, the robot deploys one cone on top of the hole, such that the cone completely covers the hole. If the robot detects a crack, the robot deploys two cones on top of the crack, such that they do not contact each other and each covers a least 5 cm of the crack. 
