@@ -3,10 +3,10 @@ This course addresses open-ended and multidisciplinary design problems, with the
 After completing this project, we were able to improve ourselves in the following aspects:
 1. Designing a solution for an initially unbounded problem, with a multidisciplinary nature, using an iterative, concurrent design process.
 2. Implementing design ideas, and creating realistic mechatronics systems.
-3. Effectively survey the industrial resources for alternative solutions.
+3. Effectively surveying the industrial resources for alternative solutions.
 4. Completing a design project (including fabrication, integration, and debugging) through the detailed design stage in a timely manner.
 5. Developing and using mathematical methods and tools for the synthesis and analysis of realistic engineering problems.
-6. Effectively perform the tasks of component search and acquisition from the market.
+6. Effectively performing the tasks of component search and acquisition from the market.
 7. Performing test and troubleshooting on different subsystems, as well as rapid prototyping using hardware-in-the-loop simulations.
 8. Participating effectively and provide leadership in an engineering design team.
 9. Gaining confidence in technical abilities.
