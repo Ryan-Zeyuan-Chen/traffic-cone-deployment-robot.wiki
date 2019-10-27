@@ -10,4 +10,4 @@ After completing this project, we improved our abilities in the following aspect
 7. Perform test and troubleshooting on different subsystems, as well as rapid prototyping using hardware-in-the-loop simulations.
 8. Participate effectively and provide leadership in an engineering design team.
 9. Gain confidence in technical abilities.
-10. Prepare and present written and oral presentations (proposals, reports, demos, ...) as part of the design procedure.
+10. Prepare and present written and oral presentations (proposals, reports, demos, etc.) as part of the design procedure.
