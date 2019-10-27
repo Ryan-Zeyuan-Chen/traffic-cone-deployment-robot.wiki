@@ -9,5 +9,5 @@ After completing this project, we were able to improve ourselves in the followin
 6. Effectively perform the tasks of component search and acquisition from the market.
 7. Performing test and troubleshooting on different subsystems, as well as rapid prototyping using hardware-in-the-loop simulations.
 8. Participating effectively and provide leadership in an engineering design team.
-9. Gain confidence in technical abilities.
+9. Gaining confidence in technical abilities.
 10. Preparing and presenting written and oral presentations (proposals, reports, demos, etc.) as part of the design procedure.
