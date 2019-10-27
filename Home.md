@@ -12,3 +12,4 @@ The goal of our project is to design and manufacture the scaled-down, proof-of-c
 * Embedded Software Engineer - Hongyu (Charlie) Chen
 * Electrical Engineer - Ryan Chen
 * Mechanical Engineer - Yutong (Irina) Zhu
+
