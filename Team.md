@@ -1,14 +1,14 @@
 # Hongyu (Charlie) Chen
-### Embedded Software Engineer
+### Embedded Software Engineer (Processing and Control)
 Hongyu is in charge of developing the embedded software for the robotic system. 
 
 # Ryan Chen
 
 <img src="https://github.com/Ryan-Zeyuan-Chen/traffic-cone-deployment-robot/blob/master/Images/Team/Ryan_Square.jpg" width="200" height="200"/>
 
-### Electrical Engineer
+### Electrical Engineer (Instrumentation and Interfacing)
 Ryan is responsible for constructing the digital and analog interfacing electronics to connect the sensors and actuators to the microcontroller board. 
 
 # Yutong (Irina) Zhu
-### Mechanical Engineer
+### Mechanical Engineer (Mechanism and Actuation)
 Yutong is responsible for constructing the platform, structure, frames, and incorporating actuators and mechanisms required in the robotic system.
